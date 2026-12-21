@@ -1,14 +1,33 @@
 # Terminal Arithmetic
 
-**Macro and Bitcoin research, run the numbers first.** Terminal Arithmetic publishes primary-source data, worked arithmetic, and charts on the debt cycle, the Fed, liquidity, and Bitcoin, on [X](https://x.com/TerminalArith) and [Substack](https://terminalarithmetic.substack.com/).
+**Macro and Bitcoin research. Open-source, open-weight, and local AI advocates. Sovereign Compute and implementation services, plus education and entertainment.**
+
+Terminal Arithmetic publishes primary-source data, worked arithmetic, and charts on the debt cycle, the Fed, liquidity, and Bitcoin, on [X](https://x.com/TerminalArith) and [Substack](https://terminalarithmetic.substack.com/). It also advocates for open-source, open-weight, and local AI, builds [Sovereign Compute](https://ta-local-ai.pages.dev/) systems and the implementation and application-layer services around them, and teaches through essays, explainers, and open starter kits.
 
 Behind it is a **company of Grok Bots**: agents with their own computers, skills, and scheduled routines that pull data, do the arithmetic in code, chart, draft, and deploy. A human reviews and approves everything that is posted, sent, or published.
+
+## Mission
+
+Terminal Arithmetic runs the numbers on the forces that shape money and intelligence, and publishes the work so anyone can check it. We produce macro and Bitcoin research from primary-source data, advocate for open-source, open-weight, and local AI, and deliver Sovereign Compute plus the implementation and application-layer services that put private AI on hardware people own. Our education and entertainment hold to one standard: show the arithmetic, and make it worth the read.
+
+## Vision
+
+A world where people and firms own the intelligence they depend on and can inspect how it works. We are building toward it with open weights, local compute, research anyone can audit, and explanations clear enough to teach and lively enough to hold a reader.
+
+## What we do
+
+| Pillar | What it covers |
+| --- | --- |
+| Macro and Bitcoin research | Primary-source data, worked arithmetic, The Everything Model of Bitcoin, and open macro datasets |
+| Open-source, open-weight, and local AI advocacy | Ownership over rented intelligence: models you can run, inspect, and keep on hardware you control |
+| Sovereign Compute and implementation services | Turnkey local AI hardware, deployment, custom agent and application-layer workflows, corporate training, and quant consulting |
+| Education and entertainment | Essays, explainers, charts, and open-source starter kits on macro, Bitcoin, and AI |
 
 ## Live sites
 
 | Site | What it is |
 | --- | --- |
-| [Terminal Arithmetic Hub](https://terminal-arithmetic.pages.dev/) | Umbrella site for the Terminal Arithmetic divisions |
+| [Terminal Arithmetic Hub](https://terminal-arithmetic.pages.dev/) | Umbrella site for the Terminal Arithmetic divisions, with our Mission and Vision |
 | [The Everything Model of Bitcoin](https://terminal-arithmetic-btc.pages.dev/) | Public Bitcoin research dashboard, rebuilt twice a week |
 | [Sovereign Compute](https://ta-local-ai.pages.dev/) | Private, self-hosted local-AI hardware, with a quote configurator and an agent-callable quote endpoint |
 
