@@ -30,6 +30,7 @@ A world where people and firms own the intelligence they depend on and can inspe
 | [Terminal Arithmetic Hub](https://terminal-arithmetic.pages.dev/) | Umbrella site for the Terminal Arithmetic divisions, with our Mission and Vision |
 | [The Everything Model of Bitcoin](https://terminal-arithmetic-btc.pages.dev/) | Public Bitcoin research dashboard, rebuilt twice a week |
 | [Sovereign Compute](https://ta-local-ai.pages.dev/) | Private, self-hosted local-AI hardware, with a quote configurator and an agent-callable quote endpoint |
+| [AI Consultation and Corporate Training](https://ta-ai-services.pages.dev/) | Domain Grounding and open-weight post-training, AI coaching, executive and company-wide training, and AI business-support consulting |
 
 ## Open repositories
 
