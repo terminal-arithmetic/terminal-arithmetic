@@ -36,9 +36,10 @@ A world where people and firms own the intelligence they depend on and can inspe
 
 | Repository | What it is |
 | --- | --- |
-| [company-of-grok-bots](https://github.com/terminal-arithmetic/company-of-grok-bots) | Sanitized showcase of the bot company: architecture, org chart, skills, routines, and runnable examples |
-| [ta-open-macro-datasets](https://github.com/terminal-arithmetic/ta-open-macro-datasets) | Public-domain macro CSV datasets with explainers and charts |
-| [agent-ready-pages-starter](https://github.com/terminal-arithmetic/agent-ready-pages-starter) | MIT starter that makes a Cloudflare Pages site readable, discoverable, and callable by AI agents |
+| [company-of-grok-bots](https://github.com/terminal-arithmetic/company-of-grok-bots) | Sanitized showcase of the bot company: architecture, org chart, skills, routines, and runnable examples. License: MITNC-1.0 (`LicenseRef-MITNC-1.0`, source-available) |
+| [ta-open-macro-datasets](https://github.com/terminal-arithmetic/ta-open-macro-datasets) | Public-domain macro CSV datasets with explainers and charts. License: CC BY 4.0 |
+| [agent-ready-pages-starter](https://github.com/terminal-arithmetic/agent-ready-pages-starter) | Starter that makes a Cloudflare Pages site readable, discoverable, and callable by AI agents. License: MITNC-1.0 (`LicenseRef-MITNC-1.0`, source-available) |
+| [declaude-migration-checklist](https://github.com/terminal-arithmetic/declaude-migration-checklist) | Six-phase checklist for moving off Claude to open-weight, model-agnostic, and local AI. License: MITNC-1.0 (`LicenseRef-MITNC-1.0`, source-available) |
 
 ## How the work ships
 
